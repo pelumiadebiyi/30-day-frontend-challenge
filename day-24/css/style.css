@@ -1,0 +1,95 @@
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #243247;
+}
+
+/* Main content container */
+main {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* School section */
+.school-section {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Main heading */
+h1 {
+    color: #0b2a6b;
+    margin-top: 0;
+}
+
+/* Paragraph */
+p {
+    line-height: 1.7;
+}
+
+/* Button */
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0b2a6b;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1645a0;
+}
+
+/* Announcements */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* School image */
+img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+/* Highlight class for JavaScript */
+.highlight {
+    color: teal;
+    background-color: lightyellow;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+/* Mood changer classes */
+.happy-mood {
+    background-color: #fff3cd;
+}
+
+.calm-mood {
+    background-color: #e0f2fe;
+}
+.happy-mood .school-section {
+    background-color: #fff3cd;
+}
+
+.calm-mood .school-section {
+    background-color: #e0f2fe;
+}
